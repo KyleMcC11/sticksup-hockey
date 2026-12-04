@@ -1,186 +1,4 @@
 game_id,game_date,home_code,away_code,period,time,event,team_code,scorer,assist1,assist2,is_pp,is_sh,is_en,is_gw,score_home,score_away,penalized_player,offence,minutes
-33211,2026-11-18,Vic,Cap,1,2:20,goal,,Maxim Schäfer,Liam Lefebvre,Noah Jettelson,True,False,False,False,0,1,,,0
-33211,2026-11-18,Vic,Cap,1,5:08,goal,,Eliot Litalien,Maxim Schäfer,Elias Schneider,True,False,False,False,0,2,,,0
-33211,2026-11-18,Vic,Cap,1,18:22,goal,,Jacob Hartlin,Maxim Schäfer,Elias Schneider,False,False,False,False,0,3,,,0
-33211,2026-11-18,Vic,Cap,1,19:29,goal,,Eliot Litalien,Romain Litalien,Aiden McCullough,False,False,False,True,0,4,,,0
-33211,2026-11-18,Vic,Cap,1,1:05,penalty,,,,,False,False,False,False,0,4,Alexey Vlasov,Delaying the game,2
-33211,2026-11-18,Vic,Cap,1,4:00,penalty,,,,,False,False,False,False,0,4,Vincent Boutet,Tripping,2
-33211,2026-11-18,Vic,Cap,1,15:37,penalty,,,,,False,False,False,False,0,4,Maxim Schäfer,Holding,2
-33211,2026-11-18,Vic,Cap,2,0:59,goal,,Cole Chandler,Brayden Reynolds,Liam Lefebvre,False,False,False,False,0,5,,,0
-33211,2026-11-18,Vic,Cap,2,4:31,goal,,Alexis Desroches,Thomas Desruisseaux,Alexis Guévin,False,False,False,False,1,5,,,0
-33211,2026-11-18,Vic,Cap,2,6:25,goal,,Liam Lefebvre,Brayden Reynolds,Tyler Roccas,False,False,False,False,1,6,,,0
-33211,2026-11-18,Vic,Cap,2,16:37,goal,,Liam Lefebvre,Cole Chandler,Brayden Reynolds,False,False,False,False,1,7,,,0
-33211,2026-11-18,Vic,Cap,2,19:18,goal,,Thomas Desruisseaux,Egor Shilov,Louis-Félix Guay,True,False,False,False,2,7,,,0
-33211,2026-11-18,Vic,Cap,2,10:37,penalty,,,,,False,False,False,False,2,7,Xavier Lebel,Hooking,2
-33211,2026-11-18,Vic,Cap,2,17:46,penalty,,,,,False,False,False,False,2,7,Alonso Gosselin,High sticking,2
-33211,2026-11-18,Vic,Cap,3,4:03,goal,,Thomas Desruisseaux,Louis-Félix Guay,Egor Shilov,True,False,False,False,3,7,,,0
-33211,2026-11-18,Vic,Cap,3,12:35,goal,,Elias Schneider,Maxim Schäfer,Romain Litalien,True,False,False,False,3,8,,,0
-33211,2026-11-18,Vic,Cap,3,3:22,penalty,,,,,False,False,False,False,3,8,Alonso Gosselin,Interference,2
-33211,2026-11-18,Vic,Cap,3,5:38,penalty,,,,,False,False,False,False,3,8,Cohen Paquet,Unsportmanlike conduct,2
-33211,2026-11-18,Vic,Cap,3,5:38,penalty,,,,,False,False,False,False,3,8,Cohen Paquet,Roughing,2
-33211,2026-11-18,Vic,Cap,3,11:53,penalty,,,,,False,False,False,False,3,8,Xavier Lebel,Holding,2
-32757,2026-11-19,Cha,NFL,1,1:27,goal,,Nolan Duskocy,Matthew Butler,Aslan Tremblay,False,False,False,False,1,0,,,0
-32757,2026-11-19,Cha,NFL,1,5:08,goal,,Liam Arsenault,Ryan Dwyer,Maddex Marmulak,False,False,False,False,1,1,,,0
-32757,2026-11-19,Cha,NFL,1,14:51,goal,,Antoine Boudreau,Matthew Butler,Nolan Duskocy,True,False,False,False,2,1,,,0
-32757,2026-11-19,Cha,NFL,1,16:00,goal,,Nolan Duskocy,Matthew Butler,Aslan Tremblay,False,False,False,False,3,1,,,0
-32757,2026-11-19,Cha,NFL,1,17:33,goal,,Liam Arsenault,Ryan Dwyer,Alexis Mathieu,False,False,False,False,3,2,,,0
-32757,2026-11-19,Cha,NFL,1,11:19,penalty,,,,,False,False,False,False,3,2,Matthew Butler,Checking from behind,2
-32757,2026-11-19,Cha,NFL,1,13:04,penalty,,,,,False,False,False,False,3,2,Liam Arsenault,Unsportmanlike conduct,2
-32757,2026-11-19,Cha,NFL,2,9:10,goal,,Tyson Goguen,Will Reynolds,Alexis Michaud,True,False,False,False,3,3,,,0
-32757,2026-11-19,Cha,NFL,2,9:52,goal,,Ryan Dwyer,Maddex Marmulak,Kingsley Austin,False,False,False,False,3,4,,,0
-32757,2026-11-19,Cha,NFL,2,14:33,goal,,Maddex Marmulak,Ryan Dwyer,Liam Arsenault,False,False,False,True,3,5,,,0
-32757,2026-11-19,Cha,NFL,2,1:03,penalty,,,,,False,False,False,False,3,5,Alexis Mathieu,Checking from behind,2
-32757,2026-11-19,Cha,NFL,2,1:03,penalty,,,,,False,False,False,False,3,5,Alexis Mathieu,Roughing,2
-32757,2026-11-19,Cha,NFL,2,1:03,penalty,,,,,False,False,False,False,3,5,Jude Herron,Roughing,2
-32757,2026-11-19,Cha,NFL,2,4:49,penalty,,,,,False,False,False,False,3,5,Benjamin Veitch,Slashing,2
-32757,2026-11-19,Cha,NFL,2,8:58,penalty,,,,,False,False,False,False,3,5,Anthony Flanagan,High sticking,2
-32757,2026-11-19,Cha,NFL,2,17:33,penalty,,,,,False,False,False,False,3,5,Jacob Veilleux,Roughing,2
-32757,2026-11-19,Cha,NFL,2,17:33,penalty,,,,,False,False,False,False,3,5,Jacob Veilleux,Unsportmanlike conduct,2
-32757,2026-11-19,Cha,NFL,2,19:57,penalty,,,,,False,False,False,False,3,5,Anthony Flanagan,Cross-checking,2
-32757,2026-11-19,Cha,NFL,3,9:06,goal,,Kimani Eccleston,William Shields,Anthony Flanagan,False,False,False,False,4,5,,,0
-32757,2026-11-19,Cha,NFL,3,19:38,goal,,Liam Arsenault,Tyson Goguen,Ryan Dwyer,False,False,True,False,4,6,,,0
-32757,2026-11-19,Cha,NFL,3,4:13,penalty,,,,,False,False,False,False,4,6,William Lundqvist,Holding,2
-32757,2026-11-19,Cha,NFL,3,19:41,penalty,,,,,False,False,False,False,4,6,Hugo Charron,Slashing,2
-32757,2026-11-19,Cha,NFL,3,19:41,penalty,,,,,False,False,False,False,4,6,Nikita Bloch,Slashing,2
-32757,2026-11-19,Cha,NFL,3,20:00,penalty,,,,,False,False,False,False,4,6,Antoine Boudreau,Unsportmanlike conduct,0
-32662,2026-11-19,BaC,Rou,1,13:27,goal,,Tate Collins,Aiden Kirkwood,,False,True,False,True,1,0,,,0
-32662,2026-11-19,BaC,Rou,1,5:55,penalty,,,,,False,False,False,False,1,0,Antoine St-Laurent,Holding,2
-32662,2026-11-19,BaC,Rou,1,6:20,penalty,,,,,False,False,False,False,1,0,Enzo Roy,Slashing,2
-32662,2026-11-19,BaC,Rou,1,13:14,penalty,,,,,False,False,False,False,1,0,Bryce Lazare,Tripping,2
-32662,2026-11-19,BaC,Rou,1,17:14,penalty,,,,,False,False,False,False,1,0,Ryan Poirier,Slashing,2
-32662,2026-11-19,BaC,Rou,2,0:32,penalty,,,,,False,False,False,False,1,0,Samuel Beauchemin,Interference,2
-32662,2026-11-19,BaC,Rou,2,3:04,penalty,,,,,False,False,False,False,1,0,Léo-Gabriel Gosselin,High sticking,2
-32662,2026-11-19,BaC,Rou,2,5:03,penalty,,,,,False,False,False,False,1,0,Ryan Poirier,Hooking,2
-32662,2026-11-19,BaC,Rou,2,10:52,penalty,,,,,False,False,False,False,1,0,Drew Allison,Slashing,2
-32662,2026-11-19,BaC,Rou,2,11:38,penalty,,,,,False,False,False,False,1,0,Antoine St-Laurent,Tripping,2
-32662,2026-11-19,BaC,Rou,2,13:17,penalty,,,,,False,False,False,False,1,0,Liam Armit,High sticking,2
-32662,2026-11-19,BaC,Rou,3,10:06,goal,,Enzo Roy,Liam Armit,Johannes Dobrovolny,False,False,False,False,2,0,,,0
-32662,2026-11-19,BaC,Rou,3,16:56,goal,,Tate Collins,,,False,False,True,False,3,0,,,0
-32662,2026-11-19,BaC,Rou,3,3:00,penalty,,,,,False,False,False,False,3,0,Xavier Sabourin,Checking from behind,2
-32662,2026-11-19,BaC,Rou,3,10:58,penalty,,,,,False,False,False,False,3,0,Zachary Hachey,Tripping,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Johannes Dobrovolny,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Tate Collins,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Liam Armit,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Andreas Straka,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Andreas Straka,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Samuel Rheault,Roughing,2
-32662,2026-11-19,BaC,Rou,3,13:38,penalty,,,,,False,False,False,False,3,0,Édouard Thériault,Roughing,2
-33144,2026-11-19,She,VdO,1,3:35,penalty,,,,,False,False,False,False,0,0,Maxim LeBlanc,Interference,2
-33144,2026-11-19,She,VdO,1,6:07,penalty,,,,,False,False,False,False,0,0,Sydney Gagnon,Tripping,2
-33144,2026-11-19,She,VdO,1,17:22,penalty,,,,,False,False,False,False,0,0,Jayden Plouffe,Tripping,2
-33144,2026-11-19,She,VdO,2,5:49,penalty,,,,,False,False,False,False,0,0,Noah McKinnon,Roughing,2
-33144,2026-11-19,She,VdO,2,11:16,penalty,,,,,False,False,False,False,0,0,Alexandre Carbonneau,Roughing,2
-33144,2026-11-19,She,VdO,2,11:16,penalty,,,,,False,False,False,False,0,0,Mathias Bourque,Roughing,2
-33144,2026-11-19,She,VdO,2,15:49,penalty,,,,,False,False,False,False,0,0,Jordan Labelle,Roughing,2
-33144,2026-11-19,She,VdO,2,15:49,penalty,,,,,False,False,False,False,0,0,Louis-Alex Tremblay,Roughing,2
-33144,2026-11-19,She,VdO,2,19:58,penalty,,,,,False,False,False,False,0,0,Jack Fitzpatrick,Roughing,2
-33144,2026-11-19,She,VdO,3,13:11,goal,,Florent Houle,Andrew Martin,Louis-Alex Tremblay,False,False,False,True,1,0,,,0
-32919,2026-11-20,Mon,SNB,1,5:50,goal,,Alexander Donovan,Brandon Delarosbil,Olivier Groulx,True,False,False,False,0,1,,,0
-32919,2026-11-20,Mon,SNB,1,17:50,goal,,Zachary Morin,Brandon Delarosbil,Jabez Seymour,False,False,False,False,0,2,,,0
-32919,2026-11-20,Mon,SNB,1,5:15,penalty,,,,,False,False,False,False,0,2,Spencer Thornborough,Hooking,2
-32919,2026-11-20,Mon,SNB,1,11:19,penalty,,,,,False,False,False,False,0,2,Julien Lanthier,Tripping,2
-32919,2026-11-20,Mon,SNB,1,19:19,penalty,,,,,False,False,False,False,0,2,Ryan Howard,Roughing,2
-32919,2026-11-20,Mon,SNB,1,19:19,penalty,,,,,False,False,False,False,0,2,Rian Chudzinski,Roughing,2
-32919,2026-11-20,Mon,SNB,2,1:25,goal,,Liam Bursaw,Jake Boguniecki,Adam Fortier-Gendron,False,False,False,False,1,2,,,0
-32919,2026-11-20,Mon,SNB,2,9:12,goal,,Rian Chudzinski,Liam Kilfoil,Shayne Gould,True,False,False,False,2,2,,,0
-32919,2026-11-20,Mon,SNB,2,8:06,penalty,,,,,False,False,False,False,2,2,Ryan Howard,Roughing,2
-32919,2026-11-20,Mon,SNB,3,2:10,goal,,Matyas Cancik,,,False,False,False,False,2,3,,,0
-32919,2026-11-20,Mon,SNB,3,3:11,goal,,Liam Bursaw,William Manchuso,Ethan Dean,False,False,False,False,3,3,,,0
-32919,2026-11-20,Mon,SNB,3,9:14,goal,,Olivier Groulx,Jamie Glance,Alexis Joseph,True,False,False,False,3,4,,,0
-32919,2026-11-20,Mon,SNB,3,10:56,goal,,Niko Tournas,,,False,False,False,False,4,4,,,0
-32919,2026-11-20,Mon,SNB,3,14:24,goal,,Zachary Morin,Dylan Rozzi,Julien Lanthier,False,False,False,True,4,5,,,0
-32919,2026-11-20,Mon,SNB,3,19:59,goal,,Olivier Groulx,Olivier Duhamel,,False,False,True,False,4,6,,,0
-32919,2026-11-20,Mon,SNB,3,8:03,penalty,,,,,False,False,False,False,4,6,Jabez Seymour,Roughing,2
-32919,2026-11-20,Mon,SNB,3,8:03,penalty,,,,,False,False,False,False,4,6,Noah Survilas,Boarding,2
-32919,2026-11-20,Mon,SNB,3,8:03,penalty,,,,,False,False,False,False,4,6,Jabez Seymour,Unsportmanlike conduct,0
-32919,2026-11-20,Mon,SNB,3,8:03,penalty,,,,,False,False,False,False,4,6,Tommy Coccaro,Unsportmanlike conduct,0
-32919,2026-11-20,Mon,SNB,3,8:03,penalty,,,,,False,False,False,False,4,6,Tommy Coccaro,Roughing,2
-32758,2026-11-20,Cha,NFL,1,3:20,goal,,Nolan Duskocy,Aslan Tremblay,Matthew Butler,False,False,False,False,1,0,,,0
-32758,2026-11-20,Cha,NFL,1,6:52,goal,,Ryan Jewer,Matthew Butler,Nolan Duskocy,False,False,False,False,2,0,,,0
-32758,2026-11-20,Cha,NFL,1,17:08,goal,,Ryan Dwyer,Kingsley Austin,,False,False,False,False,2,1,,,0
-32758,2026-11-20,Cha,NFL,1,15:02,penalty,,,,,False,False,False,False,2,1,Tyson Goguen,High sticking,2
-32758,2026-11-20,Cha,NFL,1,15:02,penalty,,,,,False,False,False,False,2,1,Hugo Charron,Roughing,2
-32758,2026-11-20,Cha,NFL,2,4:52,goal,,Nolan Duskocy,Owen Conrad,Matthew Butler,True,False,False,True,3,1,,,0
-32758,2026-11-20,Cha,NFL,2,4:05,penalty,,,,,False,False,False,False,3,1,Benjamin Girard,Cross-checking,2
-32758,2026-11-20,Cha,NFL,2,6:41,penalty,,,,,False,False,False,False,3,1,Nathan Frost,Cross-checking,2
-32758,2026-11-20,Cha,NFL,2,13:12,penalty,,,,,False,False,False,False,3,1,Artyom Mate,Unsportmanlike conduct,0
-32758,2026-11-20,Cha,NFL,2,13:12,penalty,,,,,False,False,False,False,3,1,Artyom Mate,Roughing,2
-32758,2026-11-20,Cha,NFL,2,13:12,penalty,,,,,False,False,False,False,3,1,Artyom Mate,Roughing,2
-32758,2026-11-20,Cha,NFL,2,13:12,penalty,,,,,False,False,False,False,3,1,Ryan Dwyer,Roughing,2
-32758,2026-11-20,Cha,NFL,2,18:29,penalty,,,,,False,False,False,False,3,1,Benjamin Veitch,Slashing,2
-32758,2026-11-20,Cha,NFL,3,10:59,goal,,Matthew Frost,Louis-François Bélanger,Alexis Mathieu,False,False,False,False,3,2,,,0
-32758,2026-11-20,Cha,NFL,3,12:01,penalty,,,,,False,False,False,False,3,2,Kimani Eccleston,High sticking,2
-32983,2026-11-20,Que,Cap,1,13:39,goal,,Louis-Thomas Lapointe,Egan Beveridge,Freddy Meyer,False,False,False,False,1,0,,,0
-32983,2026-11-20,Que,Cap,1,16:55,penalty,,,,,False,False,False,False,1,0,Maddox Labre,Delaying the game,2
-32983,2026-11-20,Que,Cap,2,5:17,penalty,,,,,False,False,False,False,1,0,Will Murphy,Tripping,2
-32983,2026-11-20,Que,Cap,2,8:08,penalty,,,,,False,False,False,False,1,0,Cole Chandler,Cross-checking,2
-32983,2026-11-20,Que,Cap,3,3:13,goal,,Maddox Dagenais,Alexandre Taillefer,Nathan Quinn,True,False,False,True,2,0,,,0
-32983,2026-11-20,Que,Cap,3,15:43,goal,,Eliot Litalien,Liam Lefebvre,Noah Jettelson,False,False,False,False,2,1,,,0
-32983,2026-11-20,Que,Cap,3,18:04,goal,,Maddox Dagenais,Mavrick Rousseau-Hamel,,False,False,True,False,3,1,,,0
-32983,2026-11-20,Que,Cap,3,1:57,penalty,,,,,False,False,False,False,3,1,Charles-Antoine Dubé,Roughing,2
-32983,2026-11-20,Que,Cap,3,1:57,penalty,,,,,False,False,False,False,3,1,Brayden Reynolds,Roughing,2
-32983,2026-11-20,Que,Cap,3,3:05,penalty,,,,,False,False,False,False,3,1,Jacob Hartlin,High sticking,2
-32663,2026-11-20,BaC,Rou,1,17:00,goal,,Andreas Straka,Thomas Boisvert,Eliot Ogonowski,False,False,False,False,0,1,,,0
-32663,2026-11-20,BaC,Rou,1,7:58,penalty,,,,,False,False,False,False,0,1,Zachary Hachey,Boarding,2
-32663,2026-11-20,BaC,Rou,1,9:59,penalty,,,,,False,False,False,False,0,1,Samuel Rheault,Tripping,2
-32663,2026-11-20,BaC,Rou,2,0:58,goal,,Johannes Dobrovolny,Tate Collins,Mattias Gilbert,False,False,False,False,1,1,,,0
-32663,2026-11-20,BaC,Rou,2,13:08,goal,,Thomas Boisvert,Antoine St-Laurent,Fedor Andreev,False,False,False,False,1,2,,,0
-32663,2026-11-20,BaC,Rou,2,15:12,goal,,Samuel Rheault,Zachary Petit,Zachary Lainesse,False,True,False,True,1,3,,,0
-32663,2026-11-20,BaC,Rou,2,3:54,penalty,,,,,False,False,False,False,1,3,Xavier Sabourin,Slashing,2
-32663,2026-11-20,BaC,Rou,2,11:45,penalty,,,,,False,False,False,False,1,3,Eliot Ogonowski,Elbowing,5
-32663,2026-11-20,BaC,Rou,2,11:45,penalty,,,,,False,False,False,False,1,3,Eliot Ogonowski,Elbowing,0
-32663,2026-11-20,BaC,Rou,2,11:45,penalty,,,,,False,False,False,False,1,3,Jayden Oleskiw,Roughing,2
-32663,2026-11-20,BaC,Rou,3,0:38,goal,,Aiden Kirkwood,Robin Benoit,,False,False,False,False,2,3,,,0
-32663,2026-11-20,BaC,Rou,3,2:09,goal,,Jérémy Jarret,Cole Renaud,,False,False,False,False,2,4,,,0
-32663,2026-11-20,BaC,Rou,3,12:10,penalty,,,,,False,False,False,False,2,4,Fedor Andreev,Interference,2
-32663,2026-11-20,BaC,Rou,3,12:10,penalty,,,,,False,False,False,False,2,4,Dominic Pilote,Roughing,2
-33014,2026-11-20,Rim,Vic,1,2:10,goal,,Joshua Vincent,Enzo Lottin,,False,False,False,False,0,1,,,0
-33014,2026-11-20,Rim,Vic,1,4:56,goal,,Jakob Royer,Louis-Félix Guay,Thomas Desruisseaux,False,False,False,False,0,2,,,0
-33014,2026-11-20,Rim,Vic,1,7:23,goal,,Maxmilian Mares,Mathys Dubé,,False,False,False,False,1,2,,,0
-33014,2026-11-20,Rim,Vic,1,19:03,goal,,Joshua Vincent,Loïk Gariépy,Louis-Félix Guay,False,False,False,True,1,3,,,0
-33014,2026-11-20,Rim,Vic,2,8:20,goal,,Egor Shilov,,,False,False,False,False,1,4,,,0
-33014,2026-11-20,Rim,Vic,2,14:21,goal,,Luca Nappiot,Matyas Cutta,Maxmilian Mares,False,False,False,False,2,4,,,0
-33014,2026-11-20,Rim,Vic,2,4:31,penalty,,,,,False,False,False,False,2,4,Cohen Paquet,Roughing,2
-33014,2026-11-20,Rim,Vic,2,4:31,penalty,,,,,False,False,False,False,2,4,Rafaël Cloutier,Roughing,2
-33014,2026-11-20,Rim,Vic,2,6:07,penalty,,,,,False,False,False,False,2,4,Maxime Dodier,Fighting,0
-33014,2026-11-20,Rim,Vic,2,6:07,penalty,,,,,False,False,False,False,2,4,Teddy Drury,Fighting,0
-33014,2026-11-20,Rim,Vic,2,6:07,penalty,,,,,False,False,False,False,2,4,Maxime Dodier,Fighting,5
-33014,2026-11-20,Rim,Vic,2,6:07,penalty,,,,,False,False,False,False,2,4,Teddy Drury,Fighting,5
-33014,2026-11-20,Rim,Vic,2,8:06,penalty,,,,,False,False,False,False,2,4,Louis-Félix Guay,Roughing,2
-33014,2026-11-20,Rim,Vic,2,8:06,penalty,,,,,False,False,False,False,2,4,Max Brien,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Rafaël Cloutier,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Rafaël Cloutier,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Zack Miller,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Mathéo Lepage,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Thomas Miller,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Phin Howard,Roughing,2
-33014,2026-11-20,Rim,Vic,2,9:44,penalty,,,,,False,False,False,False,2,4,Théo Gravel,Roughing,2
-33014,2026-11-20,Rim,Vic,2,12:17,penalty,,,,,False,False,False,False,2,4,Cohen Paquet,Tripping,2
-33014,2026-11-20,Rim,Vic,3,19:13,goal,,Louis-Félix Guay,,,False,False,True,False,2,5,,,0
-33014,2026-11-20,Rim,Vic,3,6:35,penalty,,,,,False,False,False,False,2,5,Alexis Guévin,Tripping,2
-32696,2026-11-20,BLB,Hal,1,4:38,goal,,Malik L'Italien,Nathan Langlois,,True,False,False,True,0,1,,,0
-32696,2026-11-20,BLB,Hal,1,8:12,goal,,Jayden Napon,Patrick McNab,Cameron Minella,False,False,False,False,0,2,,,0
-32696,2026-11-20,BLB,Hal,1,11:57,goal,,Quinn Kennedy,Mateo Nobert,,False,False,False,False,0,3,,,0
-32696,2026-11-20,BLB,Hal,1,4:33,penalty,,,,,False,False,False,False,0,3,Giovanni Collin,Roughing,2
-32696,2026-11-20,BLB,Hal,1,9:39,penalty,,,,,False,False,False,False,0,3,Mateo Nobert,Hooking,2
-32696,2026-11-20,BLB,Hal,1,19:14,penalty,,,,,False,False,False,False,0,3,Mikhail Zakharov,Checking to the head,2
-32696,2026-11-20,BLB,Hal,2,16:59,goal,,Shawn Carrier,Quinn Kennedy,Eddy Doyle,False,False,False,False,0,4,,,0
-32696,2026-11-20,BLB,Hal,2,6:10,penalty,,,,,False,False,False,False,0,4,Malik L'Italien,Cross-checking,2
-32696,2026-11-20,BLB,Hal,3,5:05,goal,,William Bent,Mateo Nobert,Brady Smith,False,False,False,False,0,5,,,0
-32696,2026-11-20,BLB,Hal,3,7:38,goal,,Nathan Langlois,Malik L'Italien,Mateo Nobert,True,False,False,False,0,6,,,0
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Eddy Doyle,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Stefano Pietrantonio,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Patrick McNab,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Cole MacLeod,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Charles-Isaac Leroux,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Giovanni Collin,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Jayden Napon,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Giovanni Collin,Roughing,2
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,Giovanni Collin,Unsportmanlike conduct,0
-32696,2026-11-20,BLB,Hal,3,7:02,penalty,,,,,False,False,False,False,0,6,PJ Fagan,Roughing,2
-32696,2026-11-20,BLB,Hal,3,11:54,penalty,,,,,False,False,False,False,0,6,Amelio Santini,Slashing,2
-32696,2026-11-20,BLB,Hal,3,14:52,penalty,,,,,False,False,False,False,0,6,Shawn Carrier,Holding,2
-32696,2026-11-20,BLB,Hal,3,19:38,penalty,,,,,False,False,False,False,0,6,Liam Campbell,Slashing,2
 33081,2026-11-21,SNB,Mon,1,14:50,goal,,Rian Chudzinski,Jackson Batchilder,Max Vilen,False,False,False,False,0,1,,,0
 33081,2026-11-21,SNB,Mon,1,1:31,penalty,,,,,False,False,False,False,0,1,Max Vilen,Cross-checking,2
 33081,2026-11-21,SNB,Mon,1,1:31,penalty,,,,,False,False,False,False,0,1,Matyas Cancik,Unsportmanlike conduct,2
@@ -690,3 +508,17 @@ game_id,game_date,home_code,away_code,period,time,event,team_code,scorer,assist1
 33212,2026-11-29,Vic,SNB,3,19:20,goal,,Alexis Joseph,Jamie Glance,Alexander Donovan,True,False,False,False,3,6,,,0
 33212,2026-11-29,Vic,SNB,3,14:32,penalty,,,,,False,False,False,False,3,6,Vincent Boutet,Tripping,2
 33212,2026-11-29,Vic,SNB,3,18:54,penalty,,,,,False,False,False,False,3,6,Loïk Gariépy,Slashing,2
+32822,2026-12-03,Dru,She,1,2:09,goal,,Jayden Rousseau,Dylan Dumont,William Dumont,True,False,False,False,1,0,,,0
+32822,2026-12-03,Dru,She,1,12:15,goal,,Dylan Dumont,William Dumont,Xavier Cormier,False,False,False,True,2,0,,,0
+32822,2026-12-03,Dru,She,1,0:39,penalty,,,,,False,False,False,False,2,0,Louis-Alex Tremblay,Hooking,2
+32822,2026-12-03,Dru,She,1,6:05,penalty,,,,,False,False,False,False,2,0,Alexandre Carbonneau,Holding,2
+32822,2026-12-03,Dru,She,1,8:07,penalty,,,,,False,False,False,False,2,0,Filip Kovalcik,Hooking,2
+32822,2026-12-03,Dru,She,1,18:32,penalty,,,,,False,False,False,False,2,0,Noah Mazzola,Tripping,2
+32822,2026-12-03,Dru,She,2,10:32,goal,,Ilya Kolmakov,,,False,False,False,False,2,1,,,0
+32822,2026-12-03,Dru,She,2,13:04,goal,,Hugo Dufour,Jacob Boucher,Filip Kovalcik,False,False,False,False,3,1,,,0
+32822,2026-12-03,Dru,She,2,19:17,penalty,,,,,False,False,False,False,3,1,Ilya Kolmakov,Cross-checking,0
+32822,2026-12-03,Dru,She,2,19:17,penalty,,,,,False,False,False,False,3,1,Ilya Kolmakov,Cross-checking,5
+32822,2026-12-03,Dru,She,2,20:00,penalty,,,,,False,False,False,False,3,1,Filip Kovalcik,High sticking,2
+32822,2026-12-03,Dru,She,3,5:46,goal,,Cooper Campbell,Jaden VanWalleghem,Sebastian Taliga,False,False,False,False,4,1,,,0
+32822,2026-12-03,Dru,She,3,18:16,goal,,Dérik Morin,Maxime-Olivier Drolet,Hugo Dufour,False,False,True,False,5,1,,,0
+32822,2026-12-03,Dru,She,3,6:39,penalty,,,,,False,False,False,False,5,1,Eliott Belzil,Cross-checking,2
