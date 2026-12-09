@@ -1,39 +1,4 @@
 game_id,game_date,home_code,away_code,period,time,event,team_code,scorer,assist1,assist2,is_pp,is_sh,is_en,is_gw,score_home,score_away,penalized_player,offence,minutes
-32821,2026-11-25,Dru,Sha,1,6:13,goal,,Dylan Dumont,Hugo Dufour,Jayden Rousseau,True,False,False,False,1,0,,,0
-32821,2026-11-25,Dru,Sha,1,8:52,goal,,Jayden Rousseau,William Dumont,Cooper Campbell,False,False,False,False,2,0,,,0
-32821,2026-11-25,Dru,Sha,1,17:01,goal,,Frédéric Bergeron,Chad Lygitsakos,Eliot Faucher,False,False,False,False,2,1,,,0
-32821,2026-11-25,Dru,Sha,1,5:14,penalty,,,,,False,False,False,False,2,1,Benjamin Corso,Interference,2
-32821,2026-11-25,Dru,Sha,2,10:17,goal,,Loic Brunet,William Dumont,Jaden VanWalleghem,False,False,False,False,3,1,,,0
-32821,2026-11-25,Dru,Sha,2,11:58,goal,,Nathan Ouellet,Vladimir Shtyrkhunov,Rhys Pederson,False,False,False,False,3,2,,,0
-32821,2026-11-25,Dru,Sha,2,18:05,goal,,Vladimir Shtyrkhunov,Chad Lygitsakos,Philippe Boucher,True,False,False,False,3,3,,,0
-32821,2026-11-25,Dru,Sha,2,3:35,penalty,,,,,False,False,False,False,3,3,Loic Brunet,Hooking,2
-32821,2026-11-25,Dru,Sha,2,14:44,penalty,,,,,False,False,False,False,3,3,Jayden Rousseau,High sticking,2
-32821,2026-11-25,Dru,Sha,2,14:44,penalty,,,,,False,False,False,False,3,3,Jayden Rousseau,High sticking,2
-32821,2026-11-25,Dru,Sha,3,19:45,goal,,Chad Lygitsakos,Dylan Laframboise,Rhys Pederson,False,False,False,True,3,4,,,0
-32821,2026-11-25,Dru,Sha,3,19:55,goal,,Kody Dupuis,,,False,False,False,False,3,5,,,0
-32821,2026-11-25,Dru,Sha,3,0:42,penalty,,,,,False,False,False,False,3,5,Jaden VanWalleghem,High sticking,2
-32821,2026-11-25,Dru,Sha,3,5:18,penalty,,,,,False,False,False,False,3,5,Rhys Pederson,Hooking,2
-32821,2026-11-25,Dru,Sha,3,7:02,penalty,,,,,False,False,False,False,3,5,,Too many players on the ice,2
-32821,2026-11-25,Dru,Sha,3,11:34,penalty,,,,,False,False,False,False,3,5,Renaud Poulin,Slashing,2
-32821,2026-11-25,Dru,Sha,3,11:48,penalty,,,,,False,False,False,False,3,5,Chad Lygitsakos,Slashing,2
-32821,2026-11-25,Dru,Sha,3,15:15,penalty,,,,,False,False,False,False,3,5,Benjamin Corso,Holding,2
-33146,2026-11-25,She,Cha,1,5:17,goal,,Antoine Provencher,Hugo Charron,Antoine Boudreau,False,False,False,False,0,1,,,0
-33146,2026-11-25,She,Cha,1,15:49,penalty,,,,,False,False,False,False,0,1,Emrick Nolette-Robidoux,Elbowing,2
-33146,2026-11-25,She,Cha,2,5:31,goal,,Sydney Gagnon,Alexandre Carbonneau,Éloi Bénard,False,False,False,False,1,1,,,0
-33146,2026-11-25,She,Cha,2,13:23,goal,,Damien Leduc,Chad Bellemare,Olivier Lampron,True,False,False,False,2,1,,,0
-33146,2026-11-25,She,Cha,2,17:55,goal,,Damien Leduc,Emrick Nolette-Robidoux,Louis-Alex Tremblay,True,False,False,False,3,1,,,0
-33146,2026-11-25,She,Cha,2,6:00,penalty,,,,,False,False,False,False,3,1,Ilya Kolmakov,Slashing,2
-33146,2026-11-25,She,Cha,2,8:05,penalty,,,,,False,False,False,False,3,1,Louis-Alex Tremblay,Holding,2
-33146,2026-11-25,She,Cha,2,11:25,penalty,,,,,False,False,False,False,3,1,Cameron Haye,Tripping,2
-33146,2026-11-25,She,Cha,2,13:46,penalty,,,,,False,False,False,False,3,1,Aslan Tremblay,Interference,2
-33146,2026-11-25,She,Cha,2,15:00,penalty,,,,,False,False,False,False,3,1,Florent Houle,Holding,2
-33146,2026-11-25,She,Cha,2,16:51,penalty,,,,,False,False,False,False,3,1,Nolan Duskocy,Holding,2
-33146,2026-11-25,She,Cha,3,1:00,goal,,Ilya Kolmakov,Florent Houle,Ilya Kuzminykh,False,False,False,True,4,1,,,0
-33146,2026-11-25,She,Cha,3,4:09,goal,,Hugo Charron,Antoine Boudreau,,False,False,False,False,4,2,,,0
-33146,2026-11-25,She,Cha,3,6:56,goal,,Éloi Bénard,Olivier Lampron,Jayden Plouffe,False,False,False,False,5,2,,,0
-33146,2026-11-25,She,Cha,3,10:49,goal,,Anthony Flanagan,Kimani Eccleston,Kage Flory,True,False,False,False,5,3,,,0
-33146,2026-11-25,She,Cha,3,19:25,goal,,Florent Houle,Samuel Rochon,,False,False,True,False,6,3,,,0
-33146,2026-11-25,She,Cha,3,9:22,penalty,,,,,False,False,False,False,6,3,Florent Houle,Cross-checking,2
 32723,2026-11-26,Cap,BLB,1,0:55,goal,,Aiden McCullough,Maxim Schäfer,,False,False,False,False,1,0,,,0
 32723,2026-11-26,Cap,BLB,1,6:37,goal,,Brayden Reynolds,Liam Lefebvre,Cole Chandler,False,False,False,True,2,0,,,0
 32723,2026-11-26,Cap,BLB,1,7:06,goal,,Romain Litalien,,,False,False,False,False,3,0,,,0
@@ -722,3 +687,21 @@ game_id,game_date,home_code,away_code,period,time,event,team_code,scorer,assist1
 33112,2026-12-06,Sha,Dru,2,18:11,penalty,,,,,False,False,False,False,5,4,Julien Bergeron,Tripping,2
 33112,2026-12-06,Sha,Dru,3,4:46,penalty,,,,,False,False,False,False,5,4,Xavier Cormier,Holding,2
 33112,2026-12-06,Sha,Dru,3,13:09,penalty,,,,,False,False,False,False,5,4,Gavin Callahan,Holding,2
+32819,2026-12-08,Dru,VdO,1,1:27,goal,,Jayden Rousseau,Dylan Dumont,William Dumont,False,False,False,False,1,0,,,0
+32819,2026-12-08,Dru,VdO,1,4:35,goal,,Hemrick Carbonneau,Benjamin Olivier,Josef Holejšovský,False,False,False,False,1,1,,,0
+32819,2026-12-08,Dru,VdO,1,5:32,goal,,Nolann Héroux,Nathan Brisson,Anthony Paré,False,False,False,False,1,2,,,0
+32819,2026-12-08,Dru,VdO,1,8:44,goal,,Louis-Félix Bourque,Eliott Belzil,Renaud Poulin,True,False,False,False,2,2,,,0
+32819,2026-12-08,Dru,VdO,1,7:41,penalty,,,,,False,False,False,False,2,2,,Interference,2
+32819,2026-12-08,Dru,VdO,1,13:14,penalty,,,,,False,False,False,False,2,2,Dérik Morin,High sticking,2
+32819,2026-12-08,Dru,VdO,1,13:14,penalty,,,,,False,False,False,False,2,2,Dérik Morin,High sticking,2
+32819,2026-12-08,Dru,VdO,1,18:22,penalty,,,,,False,False,False,False,2,2,Jacob Boucher,Tripping,2
+32819,2026-12-08,Dru,VdO,1,18:46,penalty,,,,,False,False,False,False,2,2,Filip Kovalcik,High sticking,2
+32819,2026-12-08,Dru,VdO,2,3:19,goal,,Noah McKinnon,Charles-Antoine Thériault,Philippe Veilleux,False,False,False,False,2,3,,,0
+32819,2026-12-08,Dru,VdO,2,3:28,goal,,Benjamin Olivier,Benjamin Cossette Ayotte,Hemrick Carbonneau,False,False,False,True,2,4,,,0
+32819,2026-12-08,Dru,VdO,2,6:41,goal,,Maxime Sauthier,Josef Holejšovský,Jacob Gouchie,False,False,False,False,2,5,,,0
+32819,2026-12-08,Dru,VdO,2,14:41,goal,,Eliott Belzil,Louis-Félix Bourque,Filip Kovalcik,True,False,False,False,3,5,,,0
+32819,2026-12-08,Dru,VdO,2,4:19,penalty,,,,,False,False,False,False,3,5,Josef Holejšovský,Holding,2
+32819,2026-12-08,Dru,VdO,2,14:27,penalty,,,,,False,False,False,False,3,5,Mathias Bourque,Unsportmanlike conduct,2
+32819,2026-12-08,Dru,VdO,3,0:32,goal,,Philippe Veilleux,Benjamin Cossette Ayotte,,False,False,False,False,3,6,,,0
+32819,2026-12-08,Dru,VdO,3,2:00,goal,,Alexis Benoit,,,False,False,False,False,3,7,,,0
+32819,2026-12-08,Dru,VdO,3,18:28,goal,,Jacob Gouchie,Charles-Antoine Thériault,Gabriel Provencher,False,False,False,False,3,8,,,0
