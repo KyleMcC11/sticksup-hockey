@@ -715,3 +715,24 @@ game_id,game_date,home_code,away_code,period,time,event,team_code,scorer,assist1
 33214,2026-12-13,Vic,She,3,17:52,penalty,,,,,False,False,False,False,1,5,Alexis Desroches,Roughing,2
 33214,2026-12-13,Vic,She,3,17:52,penalty,,,,,False,False,False,False,1,5,Noah Mazzola,Roughing,2
 33214,2026-12-13,Vic,She,3,19:19,penalty,,,,,False,False,False,False,1,5,Mason St-Louis,High sticking,2
+32762,2026-12-16,Cha,SNB,1,6:41,goal,,Anthony Flanagan,Parker MacDonald,,False,False,False,False,1,0,,,0
+32762,2026-12-16,Cha,SNB,1,9:58,penalty,,,,,False,False,False,False,1,0,Torkel Jennersjo,Hooking,2
+32762,2026-12-16,Cha,SNB,1,14:02,penalty,,,,,False,False,False,False,1,0,Cameron Haye,Interference,2
+32762,2026-12-16,Cha,SNB,2,8:29,goal,,Kage Flory,Nolan Duskocy,Aleksandrs Leonards Grundmanis,False,True,False,False,2,0,,,0
+32762,2026-12-16,Cha,SNB,2,6:02,penalty,,,,,False,False,False,False,2,0,Aleksandrs Leonards Grundmanis,Tripping,2
+32762,2026-12-16,Cha,SNB,2,7:05,penalty,,,,,False,False,False,False,2,0,Nathan Frost,Delaying the game,2
+32762,2026-12-16,Cha,SNB,2,9:32,penalty,,,,,False,False,False,False,2,0,Matyas Cancik,High sticking,2
+32762,2026-12-16,Cha,SNB,3,0:30,goal,,Torkel Jennersjo,Brandon Delarosbil,Cameron Chartrand,False,False,False,False,2,1,,,0
+32762,2026-12-16,Cha,SNB,3,12:52,goal,,Alexis Joseph,Jamie Glance,Rafaël Courchesne,True,False,False,False,2,2,,,0
+32762,2026-12-16,Cha,SNB,3,14:12,goal,,Anthony Flanagan,Kimani Eccleston,,False,False,False,False,3,2,,,0
+32762,2026-12-16,Cha,SNB,3,14:21,goal,,Kimani Eccleston,Hugo Charron,Ryan Jewer,False,False,False,True,4,2,,,0
+32762,2026-12-16,Cha,SNB,3,16:56,goal,,Olivier Groulx,Julien Lanthier,Alexis Joseph,False,False,False,False,4,3,,,0
+32762,2026-12-16,Cha,SNB,3,18:03,goal,,Anthony Flanagan,,,False,False,True,False,5,3,,,0
+32762,2026-12-16,Cha,SNB,3,19:35,goal,,Antoine Boudreau,Hughston Hurt,,False,False,True,False,6,3,,,0
+32762,2026-12-16,Cha,SNB,3,1:15,penalty,,,,,False,False,False,False,6,3,Bo Damphousse,Slashing,2
+32762,2026-12-16,Cha,SNB,3,9:09,penalty,,,,,False,False,False,False,6,3,Jabez Seymour,Roughing,2
+32762,2026-12-16,Cha,SNB,3,9:09,penalty,,,,,False,False,False,False,6,3,Jabez Seymour,Fighting,5
+32762,2026-12-16,Cha,SNB,3,9:09,penalty,,,,,False,False,False,False,6,3,Jabez Seymour,Fighting,0
+32762,2026-12-16,Cha,SNB,3,9:09,penalty,,,,,False,False,False,False,6,3,Cameron Haye,Fighting,5
+32762,2026-12-16,Cha,SNB,3,9:09,penalty,,,,,False,False,False,False,6,3,Cameron Haye,Fighting,0
+32762,2026-12-16,Cha,SNB,3,12:12,penalty,,,,,False,False,False,False,6,3,Jude Herron,Holding,2
